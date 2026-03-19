@@ -4,5 +4,9 @@ document.getElementById("sample-single-value").addEventListener("change", () => 
 });
 
 function getCheckedBoxesValue() {
-  
+  const checkedBoxes = document.querySelectorAll("input[name='sample-multiple-value']:checked");
+  const selected = [];
+  checkedBoxes.forEach(item => selected.push(item.value));
+
+  alert(`Selected Boxes: ${selected.join(", ")}`);
 }
